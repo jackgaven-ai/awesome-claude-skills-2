@@ -14,6 +14,7 @@
   </a>
   <a href="https://makeapullrequest.com">
     <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+    - [claude-cert-prep-skill](https://github.com/jackgaven-ai/claude-cert-prep-skill) - Study planner, domain-weight diagnostics, and scenario-question trainer for Anthropic Claude certifications (CCAR-F, CCAR-P, CCDV-F, CCAO-F). *By [@jackgaven-ai](https://github.com/jackgaven-ai)*
   </a>
   <a href="https://www.apache.org/licenses/LICENSE-2.0">
     <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="License: Apache-2.0" />
